@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-conlang-dictionary",
+  "name": "Conlang Dictionary",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Facilitate using an Obsidian vault as a dictionary for a constructed language with structured labeling, AI-assisted linking, and broken link tracking.",
+  "author": "",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
